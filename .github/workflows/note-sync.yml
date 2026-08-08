@@ -32,11 +32,15 @@ jobs:
           NOTE_CREATOR: oneup_engineer
         run: python scripts/sync_note.py
 
+      - name: URL一覧を再生成
+        if: steps.sync.outputs.changed == 'true'
+        run: python scripts/gen_image_urls.py
+
       - name: 変更をコミット & push
         if: steps.sync.outputs.changed == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/
+          git add images/ IMAGE_URLS.md
           git commit -m "note新規記事の画像を自動追加（${{ steps.sync.outputs.count }}件）"
           git push
