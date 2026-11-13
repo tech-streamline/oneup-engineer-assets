@@ -57,5 +57,6 @@
 
 | ファイル | URL |
 | --- | --- |
+| `icon/dolphin.png` | https://raw.githubusercontent.com/mamamasu-3/oneup-engineer-assets/main/images/icon/dolphin.png |
 | `icon/it_career.jpg` | https://raw.githubusercontent.com/mamamasu-3/oneup-engineer-assets/main/images/icon/it_career.jpg |
 | `icon/masu.jpg` | https://raw.githubusercontent.com/mamamasu-3/oneup-engineer-assets/main/images/icon/masu.jpg |
