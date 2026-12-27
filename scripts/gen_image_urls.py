@@ -9,7 +9,7 @@ import os
 import re
 from collections import defaultdict
 
-REPO = "mamamasu-3/oneup-engineer-assets"
+REPO = "tech-streamline/oneup-engineer-assets"
 BRANCH = "main"
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
 CREATOR = os.environ.get("NOTE_CREATOR", "oneup_engineer")

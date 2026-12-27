@@ -9,7 +9,7 @@ Assets for connpass, note, SNS, and event pages.
 URLの形式は以下の通り。
 
 ```
-https://raw.githubusercontent.com/mamamasu-3/oneup-engineer-assets/main/images/<パス>
+https://raw.githubusercontent.com/tech-streamline/oneup-engineer-assets/main/images/<パス>
 ```
 
 ## 構成
